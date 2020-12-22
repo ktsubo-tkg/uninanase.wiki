@@ -1,5 +1,5 @@
 Welcome to the uninanase wiki!
 
-ノトさん向けのナナセwiki
+のとさん向けのナナセwiki
 
 [[立ち回りについて]]
